@@ -1,0 +1,25 @@
+# Local sessions, new measurements and regenerated figures
+/sessions/
+/artifacts/
+/runs/*
+!/runs/five_axes.json
+!/runs/map02/
+!/runs/current_arm/
+!/runs/upright_current/
+/runs/upright_current/*
+!/runs/upright_current/run32/
+!/runs/upright_current/run33/
+!/runs/upright_current/run37/
+*.partial
+*.log
+*.zip
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store

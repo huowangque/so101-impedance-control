@@ -1,0 +1,43 @@
+{
+  "session": "20261216-203602-899178",
+  "profile": "whole_arm_37",
+  "feedback_trip_ma": 200.0,
+  "push_count": 31280,
+  "max_abs_ma": {
+    "shoulder_pan": 13.0,
+    "shoulder_lift": 52.0,
+    "elbow_flex": 104.0,
+    "wrist_flex": 65.0,
+    "wrist_roll": 13.0
+  },
+  "samples_at_or_above_old_threshold": [
+    {
+      "elapsed_s": 102.80404024,
+      "frame": 26201,
+      "axis": "elbow_flex",
+      "abs_ma": 104.0,
+      "written_ns": 24586272189888,
+      "following_push_frames": 5578
+    },
+    {
+      "elapsed_s": 102.85600897600001,
+      "frame": 26214,
+      "axis": "elbow_flex",
+      "abs_ma": 104.0,
+      "written_ns": 24586324232417,
+      "following_push_frames": 5565
+    }
+  ],
+  "consecutive_pairs_any_one_axis": 0,
+  "peak_to_10mm_median_s": 0.9219971714999979,
+  "peak_to_5mm_median_s": 1.1559886644999988,
+  "largest": {
+    "peak_s": 102.81202193300001,
+    "tip_mm": 207.44303672385814,
+    "min_before_next_peak_mm": 0.7507677376552849,
+    "peak_to_10mm_s": 1.1280006349999923,
+    "peak_to_5mm_s": 1.2800037049999986
+  },
+  "all_off": true,
+  "pwm_zero": true
+}

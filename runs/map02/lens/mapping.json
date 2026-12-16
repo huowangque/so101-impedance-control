@@ -1,0 +1,22 @@
+{
+  "shoulder_pan": {
+    "sign": 1,
+    "zero_deg": -3.2126513419910054
+  },
+  "shoulder_lift": {
+    "sign": 1,
+    "zero_deg": 2.1634779150734005
+  },
+  "elbow_flex": {
+    "sign": 1,
+    "zero_deg": 6.163929260173219
+  },
+  "wrist_flex": {
+    "sign": 1,
+    "zero_deg": 1.8500785202012917
+  },
+  "wrist_roll": {
+    "sign": 1,
+    "zero_deg": -3.446895812958786
+  }
+}

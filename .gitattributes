@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.stl binary
+*.gz binary
+*.png binary
+*.csv -text whitespace=cr-at-eol
+*.xml -text
+model/** -text

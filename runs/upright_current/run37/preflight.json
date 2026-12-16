@@ -1,0 +1,534 @@
+{
+  "port": "offline://so101",
+  "baudrate": 1000000,
+  "timestamp": "2026-12-16T20:36:02.962979+08:00",
+  "motors": {
+    "1": {
+      "expected_joint": "shoulder_pan",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 672,
+      "max_position_limit": 3422,
+      "homing_offset": -1463,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 2015,
+      "present_current": 0,
+      "present_voltage": 126,
+      "present_temperature": 31,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.6,
+      "servo_deg": -2.8131868131868134
+    },
+    "2": {
+      "expected_joint": "shoulder_lift",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 840,
+      "max_position_limit": 3254,
+      "homing_offset": -1986,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 1012,
+      "present_current": 0,
+      "present_voltage": 125,
+      "present_temperature": 31,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.5,
+      "servo_deg": -90.98901098901099
+    },
+    "3": {
+      "expected_joint": "elbow_flex",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 919,
+      "max_position_limit": 3175,
+      "homing_offset": -1186,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 3017,
+      "present_current": 0,
+      "present_voltage": 126,
+      "present_temperature": 31,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.6,
+      "servo_deg": 85.27472527472528
+    },
+    "4": {
+      "expected_joint": "wrist_flex",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 850,
+      "max_position_limit": 3244,
+      "homing_offset": -1991,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 1596,
+      "present_current": 0,
+      "present_voltage": 125,
+      "present_temperature": 32,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.5,
+      "servo_deg": -39.64835164835165
+    },
+    "5": {
+      "expected_joint": "wrist_roll",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 126,
+      "max_position_limit": 3968,
+      "homing_offset": 552,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 1996,
+      "present_current": 0,
+      "present_voltage": 125,
+      "present_temperature": 32,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.5,
+      "servo_deg": -4.483516483516484
+    },
+    "6": {
+      "expected_joint": "gripper",
+      "packet_status": 0,
+      "model_number": 777,
+      "firmware_major_version": 3,
+      "firmware_minor_version": 10,
+      "min_position_limit": 1241,
+      "max_position_limit": 2853,
+      "homing_offset": -1712,
+      "angular_resolution": 1,
+      "phase": 12,
+      "operating_mode": 0,
+      "torque_enable": 0,
+      "present_position": 1296,
+      "present_current": 0,
+      "present_voltage": 126,
+      "present_temperature": 33,
+      "status": 0,
+      "current_ma": 0.0,
+      "current_feedback_configured": true,
+      "voltage_v": 12.6
+    }
+  },
+  "issues": [],
+  "servo_deg": {
+    "shoulder_pan": -2.8131868131868134,
+    "shoulder_lift": -90.98901098901099,
+    "elbow_flex": 85.27472527472528,
+    "wrist_flex": -39.64835164835165,
+    "wrist_roll": -4.483516483516484
+  },
+  "arm_frames": [
+    {
+      "present_position": {
+        "start_ns": 24400016803585,
+        "end_ns": 24400017603668,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400017612608,
+        "end_ns": 24400018415527,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400038523063,
+        "end_ns": 24400039330169,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400039337872,
+        "end_ns": 24400040135633,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400060276219,
+        "end_ns": 24400061194864,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400061226406,
+        "end_ns": 24400062136881,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400082283761,
+        "end_ns": 24400083196302,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400083205377,
+        "end_ns": 24400083982607,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400104037665,
+        "end_ns": 24400104861777,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400104868474,
+        "end_ns": 24400105675036,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400125758498,
+        "end_ns": 24400126611890,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400126623540,
+        "end_ns": 24400127428600,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400147531345,
+        "end_ns": 24400148373243,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400148381182,
+        "end_ns": 24400149166158,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400169234511,
+        "end_ns": 24400170135586,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400170141697,
+        "end_ns": 24400170924015,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400191030561,
+        "end_ns": 24400191860607,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400191867142,
+        "end_ns": 24400192630592,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "present_position": {
+        "start_ns": 24400212719423,
+        "end_ns": 24400213494189,
+        "raw": [
+          2015,
+          1012,
+          3017,
+          1596,
+          1996
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "present_current": {
+        "start_ns": 24400213496081,
+        "end_ns": 24400214265678,
+        "raw": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "packet_status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

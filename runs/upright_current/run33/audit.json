@@ -1,0 +1,483 @@
+{
+  "profile": "whole_arm",
+  "gains": {
+    "stiffness_n_m": 0.0,
+    "damping_ns_m": 0.0,
+    "stiffness": [
+      19.0,
+      2.35,
+      3.15,
+      1.55,
+      19.0
+    ],
+    "damping": [
+      3.6,
+      1.04,
+      0.63,
+      0.3,
+      3.6
+    ],
+    "friction_fraction": 0.0,
+    "friction_scale_rad_s": 0.022,
+    "return_fraction": 0.0,
+    "pwm": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ma": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "travel_deg": null,
+    "target_deg": [
+      -46.0,
+      -40.0,
+      40.0
+    ],
+    "spring_scale": [
+      1.75,
+      0.285,
+      0.245,
+      0.12,
+      1.75
+    ],
+    "idle_ticks": 1,
+    "bidirectional": true,
+    "soft_elbow": true,
+    "refine_return": true,
+    "quick_return": true
+  },
+  "manual_offset_stop_deg": null,
+  "temperature_source": "servo_status",
+  "unloading_condition": [
+    44,
+    44,
+    44,
+    44,
+    44
+  ],
+  "reference_position": [
+    2010,
+    1538,
+    1673,
+    2521,
+    1790
+  ],
+  "reference_deg": [
+    -0.040095910756247743,
+    -46.910730662326145,
+    -39.04305013929411,
+    39.82025115012838,
+    -19.14651078044781
+  ],
+  "passes": [
+    {
+      "pass_id": 1,
+      "push_enabled": false,
+      "pre": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "position_before": [
+        2010,
+        1538,
+        1673,
+        2521,
+        1790
+      ],
+      "disable_ns": 7794918455930,
+      "pwm_off": {
+        "operating_mode": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "torque_enable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pwm_before": [
+        2011,
+        1538,
+        1674,
+        2521,
+        1791
+      ],
+      "enable_ns": 7794930782942,
+      "first_pwm_ns": 7794932825639,
+      "drift_deg": 0.08791208791208792,
+      "leave_ns": 7796929363051,
+      "off": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hold_position": [
+        2011,
+        1538,
+        1674,
+        2521,
+        1791
+      ],
+      "hold_ns": 7796940204478,
+      "held": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "pass_id": 2,
+      "push_enabled": true,
+      "pre": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "position_before": [
+        2011,
+        1538,
+        1674,
+        2520,
+        1791
+      ],
+      "disable_ns": 7797639622029,
+      "pwm_off": {
+        "operating_mode": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "torque_enable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "pwm_before": [
+        2011,
+        1538,
+        1674,
+        2521,
+        1791
+      ],
+      "enable_ns": 7797651603829,
+      "first_pwm_ns": 7797653525867,
+      "drift_deg": 0.08791208791208792,
+      "leave_ns": 7845577723548,
+      "off": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "hold_position": [
+        2011,
+        1542,
+        1674,
+        2517,
+        1791
+      ],
+      "hold_ns": 7845588383200,
+      "held": {
+        "operating_mode": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "torque_enable": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "lock": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "goal_time": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "status": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "checked_center_steps": 12,
+  "sustained": {
+    "push_start_ns": 7799652452065,
+    "end_ns": 7845576437027,
+    "prompt_s": null
+  },
+  "completed": true,
+  "after": {
+    "operating_mode": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "torque_enable": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "lock": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "goal_time": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "status": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

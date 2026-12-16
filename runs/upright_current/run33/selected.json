@@ -1,0 +1,124 @@
+{
+  "version": "run33",
+  "selected_on": "2026-12-16",
+  "selector": "operator",
+  "scope": "五轴连续关节阻抗，夹爪不驱动",
+  "profile": "whole_arm",
+  "reference_deg": [
+    -0.040095910756247743,
+    -46.910730662326145,
+    -39.04305013929411,
+    39.82025115012838,
+    -19.14651078044781
+  ],
+  "gains": {
+    "stiffness_n_m": 0.0,
+    "damping_ns_m": 0.0,
+    "stiffness": [
+      19.0,
+      2.35,
+      3.15,
+      1.55,
+      19.0
+    ],
+    "damping": [
+      3.6,
+      1.04,
+      0.63,
+      0.3,
+      3.6
+    ],
+    "friction_fraction": 0.0,
+    "friction_scale_rad_s": 0.022,
+    "return_fraction": 0.0,
+    "pwm": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "ma": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "travel_deg": null,
+    "target_deg": [
+      -46.0,
+      -40.0,
+      40.0
+    ],
+    "spring_scale": [
+      1.75,
+      0.285,
+      0.245,
+      0.12,
+      1.75
+    ],
+    "idle_ticks": 1,
+    "bidirectional": true,
+    "soft_elbow": true,
+    "refine_return": true,
+    "quick_return": true
+  },
+  "feedback_hz": 250,
+  "manual_timeout_s": null,
+  "end": "END",
+  "position_mode_return_included": false,
+  "joint_order": [
+    "shoulder_pan",
+    "shoulder_lift",
+    "elbow_flex",
+    "wrist_flex",
+    "wrist_roll"
+  ],
+  "peak_abs_deg": [
+    12.923076923076923,
+    23.384615384615387,
+    14.417582417582423,
+    13.450549450549445,
+    0.1758241758241752
+  ],
+  "last_200ms_signed_deg": [
+    0.08791208791208792,
+    0.3516483516483504,
+    0.0879120879120876,
+    -0.3516483516483504,
+    0.0879120879120876
+  ],
+  "forearm_3d_peak_mm": 78.51769975270054,
+  "forearm_3d_final_mm": 1.2758967405719057,
+  "tool_3d_final_mm": 1.8224285321529232,
+  "peak_time_s": 33.967998193,
+  "to_10mm_s": 1.9279952320000007,
+  "event_end_s": 37.2,
+  "duration_s": 45.923992783,
+  "clipped": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "manual_samples": 11482,
+  "positive_threshold_crossings_frames": 71,
+  "peak_speed_dps": 28.573669727350037,
+  "limitations": [
+    "本轮腕旋最大偏转不足 0.2°",
+    "本轮无明显反向前臂大幅推开",
+    "未测外力或准确离手时刻",
+    "底座和腕旋依照辨识摩擦电流换算"
+  ],
+  "python": "3.11.18",
+  "versions": {
+    "numpy": "1.24.4",
+    "mujoco": "4.0.1",
+    "scipy": "1.10.1",
+    "rustypot": "1.16.0",
+    "pyserial": "3.5",
+    "matplotlib": "3.7.5"
+  }
+}

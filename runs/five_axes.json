@@ -1,0 +1,79 @@
+{
+  "shoulder_pan": {
+    "id": 1,
+    "source": "pan01/results.json",
+    "ready_for_current_loop": false,
+    "signed_slope_nm_per_a": null,
+    "measured_speeds_deg_s": [
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "friction_current_ma": 4.070723765526773,
+    "check_error_ma": 0.04072201760575744,
+    "current_direction_to_motion_sign": -1
+  },
+  "shoulder_lift": {
+    "id": 2,
+    "source": "shoulder01/results.json",
+    "ready_for_current_loop": false,
+    "signed_slope_nm_per_a": -17.83659265512523,
+    "measured_speeds_deg_s": [
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "intercept_nm": 0.007815020894076596,
+    "paired_check_rmse_nm": 0.021708923298659366,
+    "single_side_check_rmse_nm": 0.16898428998043744,
+    "fitted_friction_nm": 0.08818122182899667
+  },
+  "elbow_flex": {
+    "id": 3,
+    "source": "elbow01/results.json",
+    "ready_for_current_loop": false,
+    "signed_slope_nm_per_a": -10.25814606402896,
+    "measured_speeds_deg_s": [
+      4.0,
+      6.0,
+      8.0
+    ],
+    "intercept_nm": -0.09146604925064612,
+    "paired_check_rmse_nm": 0.01220389129175628,
+    "single_side_check_rmse_nm": 0.22103239754659632,
+    "fitted_friction_nm": 0.18753946155938211
+  },
+  "wrist_flex": {
+    "id": 4,
+    "source": "wrist01/results.json",
+    "ready_for_current_loop": false,
+    "signed_slope_nm_per_a": -15.840741641037612,
+    "measured_speeds_deg_s": [
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "intercept_nm": -0.003915791106605905,
+    "paired_check_rmse_nm": 0.019143860943785052,
+    "single_side_check_rmse_nm": 0.06531186448324604,
+    "fitted_friction_nm": 0.08787281100200302
+  },
+  "wrist_roll": {
+    "id": 5,
+    "source": "roll01/results.json",
+    "ready_for_current_loop": false,
+    "signed_slope_nm_per_a": null,
+    "measured_speeds_deg_s": [
+      2.0,
+      4.0,
+      6.0,
+      8.0
+    ],
+    "friction_current_ma": 3.6431712322922003,
+    "check_error_ma": 0.3745252196702835,
+    "current_direction_to_motion_sign": -1
+  }
+}
