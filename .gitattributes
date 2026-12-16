@@ -2,6 +2,7 @@
 *.stl binary
 *.gz binary
 *.png binary
+*.mp4 binary
 *.csv -text whitespace=cr-at-eol
 *.xml -text
 model/** -text

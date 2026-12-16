@@ -4,6 +4,8 @@
 
 The arm yields when the operator pushes its forearm and returns to its original equilibrium after release. The controller runs five joints at a nominal 250 Hz using position feedback, gravity compensation and a current loop over the serial bus. The gripper motor stays disabled. The run37 profile smooths the increase in resistance during a forward push.
 
+**[Download the run37 hardware demo](media/so101-run37-4k-mosaic.mp4)** · 4K portrait MP4 · 22.75 s · 66.6 MB · Pixelated background and original audio
+
 ![Gripper error and forearm displacement during a 125-second hardware trial](runs/upright_current/run37/gripper_returns.png)
 
 The upper plot shows the gripper's distance from the fixed equilibrium. The lower plot shows the forward displacement of a marker on the forearm. In one unloaded trial, the gripper returned to within 5 mm for at least 200 ms after all 14 detected peaks. The largest excursion was 207.44 mm. The median time from a peak to the start of a sustained return within 10 mm was 0.922 s.
