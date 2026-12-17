@@ -31,4 +31,6 @@ The default command verifies the release files and replays 32,280 controller fra
 
 The bundled calibration belongs to one arm. Hardware mode requires an explicitly chosen serial port, compatible calibration, a low stable starting pose, and a local operator pressing START. Review the [hardware notes in Chinese](docs/hardware.md) before use. The recorded trial reached 104 mA. The controller's 200 mA feedback threshold was tested on the virtual bus.
 
-The repository is a private review copy. No project-wide distribution license has been selected.
+## License
+
+The original code, documentation and experimental data for reproducing the results are licensed under the [Apache License 2.0](LICENSE). The [SO-101 model](model/) retains its upstream license and attribution. The 4K hardware demo is provided for viewing and is excluded from the project license. See [third-party notices and license scope](THIRD_PARTY.md).

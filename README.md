@@ -1,4 +1,4 @@
-# SO-101 五轴柔顺回位控制
+# SO-101 五轴关节阻抗控制与柔顺回位
 
 [English](README.en.md) · [控制原理](docs/control.md) · [真机操作](docs/hardware.md) · [实测数据](runs/README.md)
 
@@ -60,4 +60,6 @@ python -m pip install -r requirements.txt
 | [model](model/README.md) | MuJoCo 模型、网格、来源和许可 |
 | [tests](tests/test_run37.py) | 虚拟串口和控制器回归测试 |
 
-[第三方来源与许可](THIRD_PARTY.md)
+## 许可证
+
+项目原创代码、文档和复现实验数据采用 [Apache License 2.0](LICENSE)。[SO-101 模型](model/) 保留上游许可和署名。4K 真机演示视频仅供观看，未纳入上述开源许可。详见[第三方来源与许可范围](THIRD_PARTY.md)。
